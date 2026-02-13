@@ -1,0 +1,8 @@
+{
+  "name": "my-skills",
+  "version": "0.1.0",
+  "description": "My Claude Code Skills Collection",
+  "author": "BBG",
+  "pluginType": "general",
+  "minClaudeCodeVersion": "1.0.0"
+}
